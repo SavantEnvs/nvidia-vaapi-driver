@@ -1,0 +1,14 @@
+project: savantenvs/nvidia-vaapi-driver
+target: nv-decode-jpeg
+image: $MAYHEM_DOCKER_IMAGE
+duration: 1200
+advanced_triage: false
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/nv-decode-jpeg/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/nv_decode_jpeg_fuzzer
+    libfuzzer: true
+    timeout: 5

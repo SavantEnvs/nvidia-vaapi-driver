@@ -1,0 +1,4 @@
+out/
+nv_decode_*_fuzzer
+nv_decode_*_fuzzer-standalone
+ctrf-report.json
